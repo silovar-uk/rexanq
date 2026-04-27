@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>発信・イベント告知振り返りレポート｜属性・Q12クロス強化版</title>
+<style>
+:root {
+  --red:#d9001b; --dark:#171717; --ink:#222; --muted:#6b7280; --line:#e5e7eb; --bg:#f7f7f8; --card:#ffffff;
+  --soft-red:#fff1f2; --yellow:#f5c542; --green:#2a9d55; --soft-green:#eefaf2;
+}
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif; color:var(--ink); background:linear-gradient(180deg,#fff 0%,var(--bg) 500px); line-height:1.72; }
+header { padding:44px 44px 30px; background:radial-gradient(circle at 88% 18%, rgba(217,0,27,.16), transparent 30%), linear-gradient(135deg,#111 0%,#252525 63%,#d9001b 63%,#d9001b 100%); color:#fff; }
+header .eyebrow { letter-spacing:.08em; font-size:13px; opacity:.82; }
+h1 { margin:10px 0 10px; font-size:34px; line-height:1.25; }
+header p { max-width:980px; margin:0; color:#f3f4f6; }
+main { max-width:1240px; margin:0 auto; padding:28px 24px 86px; }
+nav { position:sticky; top:0; z-index:5; background:rgba(255,255,255,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); padding:10px 24px; display:flex; gap:10px; flex-wrap:wrap; }
+nav a { color:#333; text-decoration:none; font-size:13px; padding:6px 10px; border:1px solid var(--line); border-radius:999px; background:#fff; }
+section { margin:28px 0; }
+.card, .miniCard { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.04); }
+.miniCard { padding:18px; border-radius:18px; }
+.grid { display:grid; gap:18px; } .grid.two { grid-template-columns:repeat(2,minmax(0,1fr)); } .grid.three { grid-template-columns:repeat(3,minmax(0,1fr)); } .grid.four { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:18px; }
+.kpi { background:#fff; color:#111; border:1px solid rgba(255,255,255,.2); border-radius:18px; padding:16px; box-shadow:0 8px 20px rgba(0,0,0,.08); }
+.kpi b { display:block; font-size:28px; line-height:1.1; } .kpi span { display:block; color:#555; font-size:12px; margin-top:6px; } .kpi small { display:block; color:#777; font-size:11px; margin-top:3px; }
+h2 { font-size:24px; margin:0 0 12px; display:flex; align-items:center; gap:10px; } h2::before { content:""; display:inline-block; width:8px; height:26px; border-radius:999px; background:var(--red); }
+h3 { margin:0 0 10px; font-size:17px; } h4 { margin:18px 0 8px; font-size:15px; }
+.lead { font-size:17px; margin:0 0 14px; } .note { color:var(--muted); font-size:13px; }
+.callout { border-left:5px solid var(--red); background:var(--soft-red); padding:16px 18px; border-radius:14px; margin:14px 0; }
+.callout.green { border-left-color:var(--green); background:var(--soft-green); }
+ul.clean { padding-left:1.2em; margin:8px 0 0; } ul.clean li { margin:6px 0; }
+.pill { display:inline-flex; align-items:center; padding:4px 9px; border-radius:999px; font-size:12px; border:1px solid var(--line); background:#fff; color:#333; margin:0 5px 6px 0; } .pill.red { border-color:#f8b4bd; background:#fff1f2; color:#9f1239; } .pill.green { border-color:#b7e4c7; background:#effaf3; color:#176b35; } .pill.dark { border-color:#444; background:#222; color:#fff; }
+.barrow { display:grid; grid-template-columns:minmax(180px,1.15fr) minmax(150px,2fr) 72px; gap:12px; align-items:center; padding:8px 0; border-bottom:1px solid #f0f1f3; } .barrow:last-child { border-bottom:0; }
+.barlabel { font-weight:650; font-size:13.5px; } .bartrack { height:13px; background:#f1f2f4; border-radius:999px; overflow:hidden; position:relative; } .barfill { height:100%; background:linear-gradient(90deg,var(--red),#ff5b6c); border-radius:999px; } .barfill.green { background:linear-gradient(90deg,#15803d,var(--green)); } .barfill.dark { background:linear-gradient(90deg,#111,#555); }
+.barvalue { font-weight:800; text-align:right; font-variant-numeric:tabular-nums; } .barsub { grid-column:2 / 4; color:var(--muted); font-size:12px; margin-top:-8px; }
+.tablewrap { overflow:auto; border:1px solid var(--line); border-radius:16px; background:#fff; } table { width:100%; border-collapse:collapse; font-size:13px; } th { background:#fafafa; text-align:left; padding:10px; border-bottom:1px solid var(--line); white-space:nowrap; } td { padding:10px; border-bottom:1px solid #f0f1f3; vertical-align:top; } tr:last-child td { border-bottom:0; }
+.heatmap td, .heatmap th { text-align:center; min-width:116px; } .heatmap td:first-child, .heatmap th:first-child { text-align:left; min-width:190px; position:sticky; left:0; background:#fff; z-index:1; } .heatmap th:first-child { background:#fafafa; }
+.heat { display:block; padding:8px 6px; border-radius:12px; font-variant-numeric:tabular-nums; } .heat small { display:block; color:#666; font-size:10px; margin-top:2px; font-weight:500; }
+.stackline { display:flex; justify-content:space-between; gap:12px; padding:5px 0; border-bottom:1px solid #f2f3f5; } .stackline:last-child { border-bottom:0; } .stackline b { font-size:12.5px; } .stackline span { color:#555; white-space:nowrap; font-variant-numeric:tabular-nums; }
+details { border:1px solid var(--line); border-radius:16px; background:#fff; margin:12px 0; overflow:hidden; } summary { cursor:pointer; padding:13px 16px; font-weight:800; background:#fafafa; } details > .tablewrap, details > h4 { margin:0 16px 16px; } details h4 { margin-top:16px; }
+.pos { color:#be123c; } .neg { color:#176b35; }
+.finding { display:grid; grid-template-columns:42px 1fr; gap:12px; align-items:start; padding:14px; border:1px solid var(--line); border-radius:16px; background:#fff; } .finding b.num { width:34px; height:34px; border-radius:999px; background:#111; color:#fff; display:grid; place-items:center; }
+.footer { color:var(--muted); font-size:12px; margin-top:40px; }
+@media (max-width:920px) { header { padding:32px 22px; } h1 { font-size:26px; } main { padding:18px 14px 60px; } .grid.two,.grid.three,.grid.four,.kpis { grid-template-columns:1fr; } .barrow { grid-template-columns:1fr; gap:6px; } .barvalue { text-align:left; } .barsub { grid-column:1; margin-top:0; } .heatmap td:first-child,.heatmap th:first-child { position:static; } }
+@media print { nav { display:none; } body { background:#fff; } .card,.miniCard { box-shadow:none; break-inside:avoid; } header { color:#111; background:#fff; border-bottom:3px solid var(--red); } header p { color:#333; } details { break-inside:avoid; } details:not([open]) > *:not(summary) { display:block; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">URAWA REDS / COMMUNICATION REVIEW REPORT</div>
+  <h1>発信・イベント告知振り返りレポート<br>属性・Q12クロス分析 強化版</h1>
+  <p>対象：アップロードされたJID/REXアンケートデータ。前回レポートに加えて、属性集計を徹底し、Q12「子ども有無・子どもの年代」と各設問の掛け合わせから、イベント告知の出し分け・主役設計・導線設計を再整理した。</p>
+  <div class="kpis"><div class="kpi "><b>5,381</b><span>総回答数</span><small>回答期間：2026/04/15 15:07〜2026/04/21 23:29</small></div>
+<div class="kpi "><b>1,819</b><span>JID回答</span><small>全体の33.8%</small></div>
+<div class="kpi "><b>3,562</b><span>REX回答</span><small>全体の66.2%</small></div>
+<div class="kpi "><b>58.4%</b><span>子どもがいる回答者</span><small>n=3,141</small></div></div>
+</header>
+<nav>
+  <a href="#summary">要旨</a><a href="#attributes">属性集計</a><a href="#q12">Q12深掘り</a><a href="#q7cross">Q12×企画魅力度</a><a href="#decision">判断タイミング</a><a href="#reasons">非来場理由</a><a href="#rex">REX属性</a><a href="#appendix">詳細クロス表</a>
+</nav>
+<main>
+<section id="summary" class="card">
+  <h2>結論サマリー</h2>
+  <p class="lead">今回の追加集計で一番大きいのは、<strong>“ファミリー向け施策”と一口に言っても、未就学児・小学生・中学生・高校生以上で反応がかなり違う</strong>こと。</p>
+  <div class="callout">
+    <strong>小学生向け全員プレゼントは「全体向けの主役」ではなく「小学生家庭向けの強い刃」。</strong><br>
+    全体Top2は35.0%に留まる一方、小学生の子どもがいる層では75.1%。子どもなし層は24.7%。全体告知で同列に並べると弱く見えるが、対象者に絞ればかなり強い。
+  </div>
+  <div class="grid three">
+    <div class="finding"><b class="num">1</b><div><h3>全体の主役は「来場者全員プレゼント」</h3><p>Q7内でTop2が最も高く、全体で81.6%。子ども有無を問わず強い。初報・メインビジュアルの軸にしやすい。</p></div></div>
+    <div class="finding"><b class="num">2</b><div><h3>小学生家庭は“別導線”で取りに行く</h3><p>小学生向け全プレは小学生家庭で75.1%、サッカー体験も58.4%。対象者には強いが、全体では埋もれやすい。</p></div></div>
+    <div class="finding"><b class="num">3</b><div><h3>来場判断は早い。直前だけでは遅い</h3><p>1か月以上前＋2〜3週間前で53.3%。特に子ども予定待ちの層には、詳細より先に“行く理由”を早く出す必要がある。</p></div></div>
+  </div>
+  <p class="note">注：本レポートはアンケート回答データの集計。PV/CTR/クリックログではないため、実際の発信接触率や記事別CTRは別データで検証が必要。</p>
+</section>
+
+<section id="attributes" class="card">
+  <h2>属性集計：まず母集団を見る</h2>
+  <p class="lead">回答者はREXが66.2%、JIDが33.8%。年代は40〜50代が厚く、子どもがいる回答者が58.4%。つまり、ファミリー施策を見るには十分な母数がある一方、未就学児は4.0%で相対的に小さい。</p>
+  <div class="grid two">
+    <div class="miniCard"><h3>Q12：子ども有無・年代</h3><div class="barrow">
+  <div class="barlabel">子供はいない</div>
+  <div class="bartrack"><div class="barfill red" style="width:41.6%"></div></div>
+  <div class="barvalue">41.6%</div>
+  <div class="barsub">n=2,240</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">未就学児の子どもがいる</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.0%"></div></div>
+  <div class="barvalue">4.0%</div>
+  <div class="barsub">n=213</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">小学生の子どもがいる</div>
+  <div class="bartrack"><div class="barfill red" style="width:13.3%"></div></div>
+  <div class="barvalue">13.3%</div>
+  <div class="barsub">n=718</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">中学生の子どもがいる</div>
+  <div class="bartrack"><div class="barfill red" style="width:5.9%"></div></div>
+  <div class="barvalue">5.9%</div>
+  <div class="barsub">n=320</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">高校生以上の子どもがいる</div>
+  <div class="bartrack"><div class="barfill red" style="width:35.1%"></div></div>
+  <div class="barvalue">35.1%</div>
+  <div class="barsub">n=1,890</div>
+</div></div>
+    <div class="miniCard"><h3>Q7：企画魅力度 全体ランキング</h3><div class="barrow">
+  <div class="barlabel">来場者全員プレゼント</div>
+  <div class="bartrack"><div class="barfill" style="width:100.0%"></div></div>
+  <div class="barvalue">81.6%</div>
+  <div class="barsub">平均 4.12 / 有効n=5,381</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">埼玉グルメ企画</div>
+  <div class="bartrack"><div class="barfill" style="width:75.8%"></div></div>
+  <div class="barvalue">61.9%</div>
+  <div class="barsub">平均 3.59 / 有効n=5,381</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">世界のグルメ企画</div>
+  <div class="bartrack"><div class="barfill" style="width:70.4%"></div></div>
+  <div class="barvalue">57.4%</div>
+  <div class="barsub">平均 3.48 / 有効n=5,381</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">REDSジャンボ（共通）</div>
+  <div class="bartrack"><div class="barfill" style="width:69.0%"></div></div>
+  <div class="barvalue">56.3%</div>
+  <div class="barsub">平均 3.48 / 有効n=5,381</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">フェス飯グルメ企画</div>
+  <div class="bartrack"><div class="barfill" style="width:61.7%"></div></div>
+  <div class="barvalue">50.4%</div>
+  <div class="barsub">平均 3.30 / 有効n=5,381</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">音楽・フェス感企画</div>
+  <div class="bartrack"><div class="barfill" style="width:55.5%"></div></div>
+  <div class="barvalue">45.3%</div>
+  <div class="barsub">平均 3.15 / 有効n=5,381</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">著名人ステージイベント</div>
+  <div class="bartrack"><div class="barfill" style="width:53.0%"></div></div>
+  <div class="barvalue">43.3%</div>
+  <div class="barsub">平均 3.13 / 有効n=5,381</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">サッカー体験企画</div>
+  <div class="bartrack"><div class="barfill" style="width:43.1%"></div></div>
+  <div class="barvalue">35.2%</div>
+  <div class="barsub">平均 2.93 / 有効n=5,381</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">小学生向け全員プレゼント</div>
+  <div class="bartrack"><div class="barfill" style="width:42.9%"></div></div>
+  <div class="barvalue">35.0%</div>
+  <div class="barsub">平均 2.86 / 有効n=5,381</div>
+</div></div>
+  </div>
+  <h3 style="margin-top:22px;">共通属性・行動属性</h3>
+  <div class="grid two"><div class="miniCard"><h3>居住エリア</h3><div class="barrow">
+  <div class="barlabel">さいたま市内</div>
+  <div class="bartrack"><div class="barfill red" style="width:26.9%"></div></div>
+  <div class="barvalue">26.9%</div>
+  <div class="barsub">n=1,447</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">埼玉県内（さいたま市外）</div>
+  <div class="bartrack"><div class="barfill red" style="width:36.0%"></div></div>
+  <div class="barvalue">36.0%</div>
+  <div class="barsub">n=1,938</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">東京都</div>
+  <div class="bartrack"><div class="barfill red" style="width:16.3%"></div></div>
+  <div class="barvalue">16.3%</div>
+  <div class="barsub">n=877</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">神奈川県</div>
+  <div class="bartrack"><div class="barfill red" style="width:5.0%"></div></div>
+  <div class="barvalue">5.0%</div>
+  <div class="barsub">n=268</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">千葉県</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.1%"></div></div>
+  <div class="barvalue">4.1%</div>
+  <div class="barsub">n=220</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">茨城県・栃木県・群馬県</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.9%"></div></div>
+  <div class="barvalue">4.9%</div>
+  <div class="barsub">n=266</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">その他</div>
+  <div class="bartrack"><div class="barfill red" style="width:6.8%"></div></div>
+  <div class="barvalue">6.8%</div>
+  <div class="barsub">n=365</div>
+</div></div>
+<div class="miniCard"><h3>ホームゲーム来場頻度</h3><div class="barrow">
+  <div class="barlabel">ほぼ毎試合行く</div>
+  <div class="bartrack"><div class="barfill red" style="width:12.8%"></div></div>
+  <div class="barvalue">12.8%</div>
+  <div class="barsub">n=687</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">2〜3試合に1回程度行く</div>
+  <div class="bartrack"><div class="barfill red" style="width:18.9%"></div></div>
+  <div class="barvalue">18.9%</div>
+  <div class="barsub">n=1,019</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">シーズンに数回行く</div>
+  <div class="bartrack"><div class="barfill red" style="width:43.6%"></div></div>
+  <div class="barvalue">43.6%</div>
+  <div class="barsub">n=2,346</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">年に1回程度行く</div>
+  <div class="bartrack"><div class="barfill red" style="width:10.3%"></div></div>
+  <div class="barvalue">10.3%</div>
+  <div class="barsub">n=553</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">最近1年入っていない</div>
+  <div class="bartrack"><div class="barfill red" style="width:11.5%"></div></div>
+  <div class="barvalue">11.5%</div>
+  <div class="barsub">n=620</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">ホームゲーム観戦経験がない</div>
+  <div class="bartrack"><div class="barfill red" style="width:2.9%"></div></div>
+  <div class="barvalue">2.9%</div>
+  <div class="barsub">n=156</div>
+</div></div>
+<div class="miniCard"><h3>GoGoReds!デー来場経験</h3><div class="barrow">
+  <div class="barlabel">2026年3月22日に来場した</div>
+  <div class="bartrack"><div class="barfill red" style="width:19.1%"></div></div>
+  <div class="barvalue">19.1%</div>
+  <div class="barsub">n=1,029</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">2026年は来場していないが、過去に来場したことがある</div>
+  <div class="bartrack"><div class="barfill red" style="width:41.8%"></div></div>
+  <div class="barvalue">41.8%</div>
+  <div class="barsub">n=2,248</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">来場したことはない</div>
+  <div class="bartrack"><div class="barfill red" style="width:32.1%"></div></div>
+  <div class="barvalue">32.1%</div>
+  <div class="barsub">n=1,728</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">GoGoReds!デーを知らない</div>
+  <div class="bartrack"><div class="barfill red" style="width:7.0%"></div></div>
+  <div class="barvalue">7.0%</div>
+  <div class="barsub">n=376</div>
+</div></div>
+<div class="miniCard"><h3>GW外出・レジャー予定</h3><div class="barrow">
+  <div class="barlabel">すでにある</div>
+  <div class="bartrack"><div class="barfill red" style="width:41.5%"></div></div>
+  <div class="barvalue">41.5%</div>
+  <div class="barsub">n=2,234</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">まだ決めていない</div>
+  <div class="bartrack"><div class="barfill red" style="width:37.9%"></div></div>
+  <div class="barvalue">37.9%</div>
+  <div class="barsub">n=2,038</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">今のところない</div>
+  <div class="bartrack"><div class="barfill red" style="width:20.6%"></div></div>
+  <div class="barvalue">20.6%</div>
+  <div class="barsub">n=1,109</div>
+</div></div>
+<div class="miniCard"><h3>来場判断タイミング</h3><div class="barrow">
+  <div class="barlabel">1か月以上前に決めることが多い</div>
+  <div class="bartrack"><div class="barfill red" style="width:38.4%"></div></div>
+  <div class="barvalue">38.4%</div>
+  <div class="barsub">n=2,068</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">2〜3週間前に決めることが多い</div>
+  <div class="bartrack"><div class="barfill red" style="width:14.9%"></div></div>
+  <div class="barvalue">14.9%</div>
+  <div class="barsub">n=802</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">1週間前〜前日に決めることが多い</div>
+  <div class="bartrack"><div class="barfill red" style="width:10.9%"></div></div>
+  <div class="barvalue">10.9%</div>
+  <div class="barsub">n=588</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">当日に決めることが多い</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.9%"></div></div>
+  <div class="barvalue">0.9%</div>
+  <div class="barsub">n=47</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">他の外出予定との兼ね合いで決めることが多い</div>
+  <div class="bartrack"><div class="barfill red" style="width:9.3%"></div></div>
+  <div class="barvalue">9.3%</div>
+  <div class="barsub">n=498</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">対戦相手や企画内容を見て決めることが多い</div>
+  <div class="bartrack"><div class="barfill red" style="width:9.1%"></div></div>
+  <div class="barvalue">9.1%</div>
+  <div class="barsub">n=492</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">子どもの予定が決まってから考えることが多い</div>
+  <div class="bartrack"><div class="barfill red" style="width:6.3%"></div></div>
+  <div class="barvalue">6.3%</div>
+  <div class="barsub">n=341</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">あまり決まっていない</div>
+  <div class="bartrack"><div class="barfill red" style="width:8.3%"></div></div>
+  <div class="barvalue">8.3%</div>
+  <div class="barsub">n=448</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">ホームゲームに行ったことがないのでわからない</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.8%"></div></div>
+  <div class="barvalue">1.8%</div>
+  <div class="barsub">n=97</div>
+</div></div>
+<div class="miniCard"><h3>最も行きたい日程</h3><div class="barrow">
+  <div class="barlabel">4月25日（土）vs 横浜F・マリノス</div>
+  <div class="bartrack"><div class="barfill red" style="width:15.8%"></div></div>
+  <div class="barvalue">15.8%</div>
+  <div class="barsub">n=848</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">4月29日（水・祝）vs 川崎フロンターレ</div>
+  <div class="bartrack"><div class="barfill red" style="width:19.0%"></div></div>
+  <div class="barvalue">19.0%</div>
+  <div class="barsub">n=1,025</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">5月2日（土）vs ジェフユナイテッド市原・千葉</div>
+  <div class="bartrack"><div class="barfill red" style="width:37.1%"></div></div>
+  <div class="barvalue">37.1%</div>
+  <div class="barsub">n=1,998</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">特にない</div>
+  <div class="bartrack"><div class="barfill red" style="width:28.1%"></div></div>
+  <div class="barvalue">28.1%</div>
+  <div class="barsub">n=1,510</div>
+</div></div>
+<div class="miniCard"><h3>性別</h3><div class="barrow">
+  <div class="barlabel">男性</div>
+  <div class="bartrack"><div class="barfill red" style="width:77.4%"></div></div>
+  <div class="barvalue">77.4%</div>
+  <div class="barsub">n=4,165</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">女性</div>
+  <div class="bartrack"><div class="barfill red" style="width:21.1%"></div></div>
+  <div class="barvalue">21.1%</div>
+  <div class="barsub">n=1,135</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">その他</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.3%"></div></div>
+  <div class="barvalue">0.3%</div>
+  <div class="barsub">n=17</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">回答しない</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.2%"></div></div>
+  <div class="barvalue">1.2%</div>
+  <div class="barsub">n=64</div>
+</div></div>
+<div class="miniCard"><h3>年代</h3><div class="barrow">
+  <div class="barlabel">10代</div>
+  <div class="bartrack"><div class="barfill red" style="width:2.2%"></div></div>
+  <div class="barvalue">2.2%</div>
+  <div class="barsub">n=121</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">20代</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.5%"></div></div>
+  <div class="barvalue">4.5%</div>
+  <div class="barsub">n=241</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">30代</div>
+  <div class="bartrack"><div class="barfill red" style="width:12.1%"></div></div>
+  <div class="barvalue">12.1%</div>
+  <div class="barsub">n=650</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">40代</div>
+  <div class="bartrack"><div class="barfill red" style="width:26.9%"></div></div>
+  <div class="barvalue">26.9%</div>
+  <div class="barsub">n=1,448</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">50代</div>
+  <div class="bartrack"><div class="barfill red" style="width:35.0%"></div></div>
+  <div class="barvalue">35.0%</div>
+  <div class="barsub">n=1,883</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">60代以上</div>
+  <div class="bartrack"><div class="barfill red" style="width:19.3%"></div></div>
+  <div class="barvalue">19.3%</div>
+  <div class="barsub">n=1,038</div>
+</div></div>
+<div class="miniCard"><h3>結婚状況</h3><div class="barrow">
+  <div class="barlabel">既婚</div>
+  <div class="bartrack"><div class="barfill red" style="width:68.4%"></div></div>
+  <div class="barvalue">68.4%</div>
+  <div class="barsub">n=3,683</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">未婚</div>
+  <div class="bartrack"><div class="barfill red" style="width:24.9%"></div></div>
+  <div class="barvalue">24.9%</div>
+  <div class="barsub">n=1,338</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">その他</div>
+  <div class="bartrack"><div class="barfill red" style="width:3.0%"></div></div>
+  <div class="barvalue">3.0%</div>
+  <div class="barsub">n=161</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">回答しない</div>
+  <div class="bartrack"><div class="barfill red" style="width:3.7%"></div></div>
+  <div class="barvalue">3.7%</div>
+  <div class="barsub">n=199</div>
+</div></div></div>
+</section>
+
+<section id="q12" class="card">
+  <h2>Q12深掘り：子ども有無・年代で何が変わるか</h2>
+  <div class="grid three">
+    <div class="miniCard"><h3>子どもあり/なし</h3><p><strong>子どもあり：</strong>3,141件（58.4%）<br><strong>子どもなし：</strong>2,240件（41.6%）</p><p class="note">子どもありの内訳は高校生以上が最も多く、次いで小学生。未就学児は母数が小さいため解釈はやや慎重に。</p></div>
+    <div class="miniCard"><h3>小学生家庭の特徴</h3><p>小学生向け全プレTop2が<strong>75.1%</strong>、サッカー体験が<strong>58.4%</strong>。全体平均との差が最も大きい。</p><span class="pill red">対象告知向き</span><span class="pill green">親子導線</span></div>
+    <div class="miniCard"><h3>中学生・高校生以上の特徴</h3><p>中学生はフェス飯・音楽・著名人ステージの反応が相対的に高い。高校生以上は全体傾向に近く、ファミリーというより大人同行層に近い。</p><span class="pill dark">体験より滞在価値</span></div>
+  </div>
+  <h3 style="margin-top:22px;">Q12別：企画ごとの最も反応が高い層</h3>
+  <div class="tablewrap"><table class=""><thead><tr><th>企画</th><th>最もTop2が高いQ12区分</th><th>Top2/平均</th><th>最大差</th></tr></thead><tbody><tr><td>REDSジャンボ（共通）</td><td>小学生</td><td>61.1% / 平均3.63</td><td>高校生以上との差 +7.3pt</td></tr>
+<tr><td>小学生向け全員プレゼント</td><td>小学生</td><td>75.1% / 平均3.98</td><td>子どもなしとの差 +50.4pt</td></tr>
+<tr><td>サッカー体験企画</td><td>小学生</td><td>58.4% / 平均3.56</td><td>高校生以上との差 +28.5pt</td></tr>
+<tr><td>世界のグルメ企画</td><td>中学生</td><td>60.6% / 平均3.47</td><td>小学生との差 +7.6pt</td></tr>
+<tr><td>著名人ステージイベント</td><td>中学生</td><td>51.2% / 平均3.29</td><td>子どもなしとの差 +11.1pt</td></tr>
+<tr><td>埼玉グルメ企画</td><td>中学生</td><td>65.3% / 平均3.67</td><td>小学生との差 +8.5pt</td></tr>
+<tr><td>音楽・フェス感企画</td><td>中学生</td><td>52.8% / 平均3.36</td><td>子どもなしとの差 +11.4pt</td></tr>
+<tr><td>来場者全員プレゼント</td><td>小学生</td><td>88.3% / 平均4.30</td><td>未就学児との差 +11.8pt</td></tr>
+<tr><td>フェス飯グルメ企画</td><td>中学生</td><td>57.2% / 平均3.50</td><td>小学生との差 +10.3pt</td></tr></tbody></table></div>
+</section>
+
+<section id="q7cross" class="card">
+  <h2>Q12 × Q7：企画魅力度クロス</h2>
+  <p class="lead">ここが今回の肝。全体で見ると弱く見える企画でも、対象者別に見ると“刺さっている”ものがある。</p>
+  <div class="tablewrap"><table class="heatmap"><thead><tr><th>企画</th><th>子どもなし</th><th>未就学児</th><th>小学生</th><th>中学生</th><th>高校生以上</th></tr></thead><tbody><tr><td>REDSジャンボ（共通）</td><td><span class="heat" style="background:rgba(217,0,27,0.193);font-weight:500;">55.9%<small>平均3.44</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.207);font-weight:700;">59.6%<small>平均3.58</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.213);font-weight:700;">61.1%<small>平均3.63</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.211);font-weight:700;">60.6%<small>平均3.63</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.186);font-weight:500;">53.8%<small>平均3.42</small></span></td></tr>
+<tr><td>小学生向け全員プレゼント</td><td><span class="heat" style="background:rgba(217,0,27,0.077);font-weight:500;">24.7%<small>平均2.52</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.190);font-weight:500;">54.9%<small>平均3.43</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.265);font-weight:700;">75.1%<small>平均3.98</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.134);font-weight:500;">40.0%<small>平均3.11</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.093);font-weight:500;">28.9%<small>平均2.73</small></span></td></tr>
+<tr><td>サッカー体験企画</td><td><span class="heat" style="background:rgba(217,0,27,0.099);font-weight:500;">30.4%<small>平均2.76</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.157);font-weight:500;">46.0%<small>平均3.15</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.202);font-weight:500;">58.4%<small>平均3.56</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.137);font-weight:500;">40.6%<small>平均3.06</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.097);font-weight:500;">29.9%<small>平均2.84</small></span></td></tr>
+<tr><td>世界のグルメ企画</td><td><span class="heat" style="background:rgba(217,0,27,0.204);font-weight:700;">58.7%<small>平均3.52</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.202);font-weight:500;">58.2%<small>平均3.54</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.183);font-weight:500;">53.1%<small>平均3.41</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.211);font-weight:700;">60.6%<small>平均3.47</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.197);font-weight:500;">57.0%<small>平均3.46</small></span></td></tr>
+<tr><td>著名人ステージイベント</td><td><span class="heat" style="background:rgba(217,0,27,0.135);font-weight:500;">40.1%<small>平均3.06</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.143);font-weight:500;">42.3%<small>平均3.11</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.138);font-weight:500;">41.1%<small>平均3.09</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.176);font-weight:500;">51.2%<small>平均3.29</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.159);font-weight:500;">46.6%<small>平均3.20</small></span></td></tr>
+<tr><td>埼玉グルメ企画</td><td><span class="heat" style="background:rgba(217,0,27,0.221);font-weight:700;">63.3%<small>平均3.62</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.225);font-weight:700;">64.3%<small>平均3.63</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.197);font-weight:500;">56.8%<small>平均3.48</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.228);font-weight:700;">65.3%<small>平均3.67</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.213);font-weight:700;">61.3%<small>平均3.58</small></span></td></tr>
+<tr><td>音楽・フェス感企画</td><td><span class="heat" style="background:rgba(217,0,27,0.140);font-weight:500;">41.4%<small>平均3.04</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.148);font-weight:500;">43.7%<small>平均3.11</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.159);font-weight:500;">46.7%<small>平均3.15</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.182);font-weight:500;">52.8%<small>平均3.36</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.166);font-weight:500;">48.4%<small>平均3.23</small></span></td></tr>
+<tr><td>来場者全員プレゼント</td><td><span class="heat" style="background:rgba(217,0,27,0.279);font-weight:700;">79.0%<small>平均4.06</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.270);font-weight:700;">76.5%<small>平均3.90</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.314);font-weight:700;">88.3%<small>平均4.30</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.306);font-weight:700;">86.2%<small>平均4.28</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.291);font-weight:700;">82.1%<small>平均4.11</small></span></td></tr>
+<tr><td>フェス飯グルメ企画</td><td><span class="heat" style="background:rgba(217,0,27,0.166);font-weight:500;">48.6%<small>平均3.28</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.190);font-weight:500;">54.9%<small>平均3.34</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.160);font-weight:500;">46.9%<small>平均3.19</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.198);font-weight:500;">57.2%<small>平均3.50</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.180);font-weight:500;">52.2%<small>平均3.32</small></span></td></tr></tbody></table></div>
+  <div class="callout green">
+    <strong>読み取り：</strong>小学生向け施策は、小学生家庭に明確に寄る。逆にグルメ企画は子ども有無による差が小さく、全体向けの共通フックにしやすい。<br>
+    告知上は「全員に刺す主役」と「対象者に刺す枝」を分けるのがよい。
+  </div>
+  <h3>子どもなし vs 子どもあり：Top2差分</h3>
+  <div class="tablewrap"><table class=""><thead><tr><th>企画</th><th>子どもなし</th><th>子どもあり</th><th>差分</th></tr></thead><tbody><tr><td>REDSジャンボ（共通）</td><td>55.9%</td><td>56.6%</td><td><strong class="pos">+0.6pt</strong></td></tr>
+<tr><td>小学生向け全員プレゼント</td><td>24.7%</td><td>42.4%</td><td><strong class="pos">+17.7pt</strong></td></tr>
+<tr><td>サッカー体験企画</td><td>30.4%</td><td>38.6%</td><td><strong class="pos">+8.2pt</strong></td></tr>
+<tr><td>世界のグルメ企画</td><td>58.7%</td><td>56.5%</td><td><strong class="neg">-2.2pt</strong></td></tr>
+<tr><td>著名人ステージイベント</td><td>40.1%</td><td>45.5%</td><td><strong class="pos">+5.4pt</strong></td></tr>
+<tr><td>埼玉グルメ企画</td><td>63.3%</td><td>60.9%</td><td><strong class="neg">-2.4pt</strong></td></tr>
+<tr><td>音楽・フェス感企画</td><td>41.4%</td><td>48.1%</td><td><strong class="pos">+6.7pt</strong></td></tr>
+<tr><td>来場者全員プレゼント</td><td>79.0%</td><td>83.5%</td><td><strong class="pos">+4.6pt</strong></td></tr>
+<tr><td>フェス飯グルメ企画</td><td>48.6%</td><td>51.7%</td><td><strong class="pos">+3.1pt</strong></td></tr></tbody></table></div>
+</section>
+
+<section id="decision" class="grid two">
+  <div class="card">
+    <h2>Q12 × Q6：来場判断タイミング</h2>
+    <p class="lead">子どもがいる層、とくに小学生・中学生では「子どもの予定が決まってから考える」が目立つ。</p>
+    <h4>Q12 × 来場判断タイミング</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>1か月以上前に決めることが多い</th><th>2〜3週間前に決めることが多い</th><th>1週間前〜前日に決めることが多い</th><th>当日に決めることが多い</th><th>他の外出予定との兼ね合いで決めることが多い</th><th>対戦相手や企画内容を見て決めることが多い</th><th>子どもの予定が決まってから考えることが多い</th><th>あまり決まっていない</th><th>ホームゲームに行ったことがないのでわからない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.298);font-weight:700;">41.2%<small>n=924</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.144);font-weight:500;">14.6%<small>n=327</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.132);font-weight:500;">12.5%<small>n=279</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.066);font-weight:500;">1.0%<small>n=22</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.114);font-weight:500;">9.3%<small>n=209</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.115);font-weight:500;">9.6%<small>n=215</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.061);font-weight:500;">0.2%<small>n=4</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.118);font-weight:500;">10.0%<small>n=225</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.069);font-weight:500;">1.6%<small>n=35</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.263);font-weight:700;">35.2%<small>n=75</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.177);font-weight:500;">20.2%<small>n=43</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.120);font-weight:500;">10.3%<small>n=22</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.063);font-weight:500;">0.5%<small>n=1</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.125);font-weight:500;">11.3%<small>n=24</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.090);font-weight:500;">5.2%<small>n=11</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.101);font-weight:500;">7.0%<small>n=15</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.112);font-weight:500;">8.9%<small>n=19</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.068);font-weight:500;">1.4%<small>n=3</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.252);font-weight:700;">33.1%<small>n=238</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.142);font-weight:500;">14.2%<small>n=102</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.108);font-weight:500;">8.4%<small>n=60</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.062);font-weight:500;">0.4%<small>n=3</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.112);font-weight:500;">9.1%<small>n=65</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.093);font-weight:500;">5.7%<small>n=41</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.197);font-weight:500;">23.7%<small>n=170</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.079);font-weight:500;">3.2%<small>n=23</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.073);font-weight:500;">2.2%<small>n=16</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.230);font-weight:700;">29.4%<small>n=94</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.165);font-weight:500;">18.1%<small>n=58</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.094);font-weight:500;">5.9%<small>n=19</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.062);font-weight:500;">0.3%<small>n=1</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.100);font-weight:500;">6.9%<small>n=22</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.091);font-weight:500;">5.3%<small>n=17</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.223);font-weight:700;">28.1%<small>n=90</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.089);font-weight:500;">5.0%<small>n=16</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.065);font-weight:500;">0.9%<small>n=3</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.285);font-weight:700;">39.0%<small>n=737</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.143);font-weight:500;">14.4%<small>n=272</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.124);font-weight:500;">11.0%<small>n=208</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.066);font-weight:500;">1.1%<small>n=20</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.114);font-weight:500;">9.4%<small>n=178</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.124);font-weight:500;">11.0%<small>n=208</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.079);font-weight:500;">3.3%<small>n=62</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.110);font-weight:500;">8.7%<small>n=165</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.072);font-weight:500;">2.1%<small>n=40</small></span></td></tr></tbody></table></div>
+    <div class="callout"><strong>運用示唆：</strong>小学生家庭向けには、直前の詳細告知だけでなく、早い段階で「この日は子どもと行く価値がある」と判断できる見出し・特典・所要時間・参加条件を出す必要がある。</div>
+  </div>
+  <div class="card">
+    <h2>Q12 × Q8：行きたい日程</h2>
+    <p class="lead">5/2千葉戦は全区分で強い。一方、4/25横浜FM戦は未就学児・小学生家庭で相対的に上がる。</p>
+    <h4>Q12 × 最も行きたい日程</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>4月25日（土）vs 横浜F・マリノス</th><th>4月29日（水・祝）vs 川崎フロンターレ</th><th>5月2日（土）vs ジェフユナイテッド市原・千葉</th><th>特にない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.125);font-weight:500;">12.6%<small>n=282</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.151);font-weight:500;">17.5%<small>n=393</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.252);font-weight:700;">36.9%<small>n=827</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.231);font-weight:700;">32.9%<small>n=738</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.197);font-weight:500;">26.3%<small>n=56</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.119);font-weight:500;">11.3%<small>n=24</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.258);font-weight:700;">38.0%<small>n=81</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.187);font-weight:500;">24.4%<small>n=52</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.181);font-weight:500;">23.3%<small>n=167</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.143);font-weight:500;">16.0%<small>n=115</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.274);font-weight:700;">41.1%<small>n=295</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.162);font-weight:500;">19.6%<small>n=141</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.136);font-weight:500;">14.7%<small>n=47</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.162);font-weight:500;">19.7%<small>n=63</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.287);font-weight:700;">43.8%<small>n=140</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.174);font-weight:500;">21.9%<small>n=70</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.141);font-weight:500;">15.7%<small>n=296</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.178);font-weight:500;">22.8%<small>n=430</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.240);font-weight:700;">34.7%<small>n=655</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.200);font-weight:500;">26.9%<small>n=509</small></span></td></tr></tbody></table></div>
+    <div class="callout green"><strong>運用示唆：</strong>4/25は“ファミリー寄せ”、5/2は“全体寄せ”の整理がしやすい。複数試合を同列で出すより、日程ごとの役割を分けた方が伝わる。</div>
+  </div>
+</section>
+
+<section id="reasons" class="card">
+  <h2>Q4：GoGoReds!デー非来場理由</h2>
+  <p class="lead">全体では「都合が合わなかった」「チーム状況」「子ども550円は自分には関係ない」が上位。Q12で見ると、理由の出方が変わる。</p>
+  <div class="grid two">
+    <div class="miniCard"><h3>全体：非来場理由 Top12</h3><div class="barrow">
+  <div class="barlabel">仕事・学校・部活などで都合が合わなかった</div>
+  <div class="bartrack"><div class="barfill red" style="width:100.0%"></div></div>
+  <div class="barvalue">17.6%</div>
+  <div class="barsub">n=779</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">浦和レッズのチーム状況が来場の後押しにならなかった</div>
+  <div class="bartrack"><div class="barfill red" style="width:67.1%"></div></div>
+  <div class="barvalue">11.8%</div>
+  <div class="barsub">n=523</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">子ども550円は自分には関係ないと思った</div>
+  <div class="bartrack"><div class="barfill red" style="width:58.3%"></div></div>
+  <div class="barvalue">10.2%</div>
+  <div class="barsub">n=454</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">その他</div>
+  <div class="bartrack"><div class="barfill red" style="width:48.1%"></div></div>
+  <div class="barvalue">8.5%</div>
+  <div class="barsub">n=375</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">通常のリーグ戦と比べて、特別に行きたいとは思わなかった</div>
+  <div class="bartrack"><div class="barfill red" style="width:31.7%"></div></div>
+  <div class="barvalue">5.6%</div>
+  <div class="barsub">n=247</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">当日のイベントや内容をよく知らなかった</div>
+  <div class="bartrack"><div class="barfill red" style="width:29.9%"></div></div>
+  <div class="barvalue">5.3%</div>
+  <div class="barsub">n=233</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">キックオフ時間が16時で行きにくかった</div>
+  <div class="bartrack"><div class="barfill red" style="width:29.4%"></div></div>
+  <div class="barvalue">5.2%</div>
+  <div class="barsub">n=229</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">アクセスや移動が負担だった</div>
+  <div class="bartrack"><div class="barfill red" style="width:26.3%"></div></div>
+  <div class="barvalue">4.6%</div>
+  <div class="barsub">n=205</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">3連休の最終日だったため、行くのを控えた</div>
+  <div class="bartrack"><div class="barfill red" style="width:25.2%"></div></div>
+  <div class="barvalue">4.4%</div>
+  <div class="barsub">n=196</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">対戦相手（町田）にあまり興味を持てなかった</div>
+  <div class="bartrack"><div class="barfill red" style="width:24.4%"></div></div>
+  <div class="barvalue">4.3%</div>
+  <div class="barsub">n=190</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">2026年3月22日がGoGoReds!デーであることを知らなかった</div>
+  <div class="bartrack"><div class="barfill red" style="width:24.3%"></div></div>
+  <div class="barvalue">4.3%</div>
+  <div class="barsub">n=189</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">お花見などの別の予定を立てていた</div>
+  <div class="bartrack"><div class="barfill red" style="width:20.9%"></div></div>
+  <div class="barvalue">3.7%</div>
+  <div class="barsub">n=163</div>
+</div></div>
+    <div class="miniCard"><h3>Q12別の見方</h3><ul class="clean"><li><strong>小学生・中学生：</strong>仕事・学校・部活など、予定都合が最上位。告知だけではなく、開催日・時間・参加条件の影響が大きい。</li><li><strong>子どもなし・高校生以上：</strong>「子ども550円は関係ない」が上位。対象者限定施策を全体の主役にすると、自分ごと化しにくい。</li><li><strong>未就学児：</strong>チーム状況・その他・キックオフ時間が上位。小さい子を連れて行く負担感への配慮が必要。</li></ul></div>
+  </div>
+  <h4>Q12 × 非来場理由（来場者除外／各区分Top8）</h4><div class="tablewrap"><table class=""><thead><tr><th>Q12区分</th><th>有効n</th><th>内訳</th></tr></thead><tbody><tr><td>子どもなし</td><td>1,855</td><td><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>14.6% / n=271</span></div><div class="stackline"><b>子ども550円は自分には関係ないと思った</b><span>12.3% / n=228</span></div><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>12.2% / n=226</span></div><div class="stackline"><b>その他</b><span>7.2% / n=133</span></div><div class="stackline"><b>通常のリーグ戦と比べて、特別に行きたいとは思わなかった</b><span>7.0% / n=130</span></div><div class="stackline"><b>キックオフ時間が16時で行きにくかった</b><span>4.9% / n=91</span></div><div class="stackline"><b>アクセスや移動が負担だった</b><span>4.9% / n=90</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>4.7% / n=88</span></div></td></tr>
+<tr><td>未就学児</td><td>179</td><td><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>18.4% / n=33</span></div><div class="stackline"><b>その他</b><span>16.8% / n=30</span></div><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>11.7% / n=21</span></div><div class="stackline"><b>キックオフ時間が16時で行きにくかった</b><span>7.8% / n=14</span></div><div class="stackline"><b>2026年3月22日がGoGoReds!デーであることを知らなかった</b><span>4.5% / n=8</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>4.5% / n=8</span></div><div class="stackline"><b>子ども550円は自分には関係ないと思った</b><span>4.5% / n=8</span></div><div class="stackline"><b>通常のリーグ戦と比べて、特別に行きたいとは思わなかった</b><span>4.5% / n=8</span></div></td></tr>
+<tr><td>小学生</td><td>557</td><td><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>25.9% / n=144</span></div><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>10.8% / n=60</span></div><div class="stackline"><b>キックオフ時間が16時で行きにくかった</b><span>9.5% / n=53</span></div><div class="stackline"><b>その他</b><span>7.4% / n=41</span></div><div class="stackline"><b>3連休の最終日だったため、行くのを控えた</b><span>7.4% / n=41</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>5.6% / n=31</span></div><div class="stackline"><b>2026年3月22日がGoGoReds!デーであることを知らなかった</b><span>5.0% / n=28</span></div><div class="stackline"><b>アクセスや移動が負担だった</b><span>4.5% / n=25</span></div></td></tr>
+<tr><td>中学生</td><td>250</td><td><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>29.2% / n=73</span></div><div class="stackline"><b>その他</b><span>13.6% / n=34</span></div><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>10.4% / n=26</span></div><div class="stackline"><b>子ども550円は自分には関係ないと思った</b><span>5.2% / n=13</span></div><div class="stackline"><b>通常のリーグ戦と比べて、特別に行きたいとは思わなかった</b><span>4.8% / n=12</span></div><div class="stackline"><b>お花見などの別の予定を立てていた</b><span>4.8% / n=12</span></div><div class="stackline"><b>キックオフ時間が16時で行きにくかった</b><span>4.8% / n=12</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>4.4% / n=11</span></div></td></tr>
+<tr><td>高校生以上</td><td>1,596</td><td><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>16.9% / n=270</span></div><div class="stackline"><b>子ども550円は自分には関係ないと思った</b><span>12.7% / n=202</span></div><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>11.2% / n=178</span></div><div class="stackline"><b>その他</b><span>8.6% / n=137</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>6.0% / n=95</span></div><div class="stackline"><b>通常のリーグ戦と比べて、特別に行きたいとは思わなかった</b><span>4.9% / n=79</span></div><div class="stackline"><b>対戦相手（町田）にあまり興味を持てなかった</b><span>4.7% / n=75</span></div><div class="stackline"><b>2026年3月22日がGoGoReds!デーであることを知らなかった</b><span>4.6% / n=74</span></div></td></tr></tbody></table></div>
+</section>
+
+<section id="rex" class="card">
+  <h2>REX会員属性：会員側の厚みを見る</h2>
+  <p class="lead">REXは回答全体の66.2%。REGULAR大人・WHITEが中心で、地域は埼玉県が63.2%。会員向け施策は、既存ファンとしての来場経験・ステージ差も見ながら設計したい。</p>
+  <div class="grid two"><div class="miniCard"><h3>REX：今年度コース</h3><div class="barrow">
+  <div class="barlabel">REGULAR（大人）</div>
+  <div class="bartrack"><div class="barfill red" style="width:54.2%"></div></div>
+  <div class="barvalue">54.2%</div>
+  <div class="barsub">n=1,929</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">WHITE</div>
+  <div class="bartrack"><div class="barfill red" style="width:43.5%"></div></div>
+  <div class="barvalue">43.5%</div>
+  <div class="barsub">n=1,551</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">REGULAR（U-18）</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.8%"></div></div>
+  <div class="barvalue">1.8%</div>
+  <div class="barsub">n=64</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">REGULAR（SCHOOL）</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.3%"></div></div>
+  <div class="barvalue">0.3%</div>
+  <div class="barsub">n=11</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">REGULAR（REDSLAND）</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.2%"></div></div>
+  <div class="barvalue">0.2%</div>
+  <div class="barsub">n=7</div>
+</div></div>
+<div class="miniCard"><h3>REX：現在ステージ</h3><div class="barrow">
+  <div class="barlabel">WHITE</div>
+  <div class="bartrack"><div class="barfill red" style="width:43.5%"></div></div>
+  <div class="barvalue">43.5%</div>
+  <div class="barsub">n=1,551</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">GOLD</div>
+  <div class="bartrack"><div class="barfill red" style="width:30.4%"></div></div>
+  <div class="barvalue">30.4%</div>
+  <div class="barsub">n=1,084</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">BRONZE</div>
+  <div class="bartrack"><div class="barfill red" style="width:12.2%"></div></div>
+  <div class="barvalue">12.2%</div>
+  <div class="barsub">n=435</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">SILVER</div>
+  <div class="bartrack"><div class="barfill red" style="width:9.5%"></div></div>
+  <div class="barvalue">9.5%</div>
+  <div class="barsub">n=339</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">RED</div>
+  <div class="bartrack"><div class="barfill red" style="width:2.0%"></div></div>
+  <div class="barvalue">2.0%</div>
+  <div class="barsub">n=71</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">U-18</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.8%"></div></div>
+  <div class="barvalue">1.8%</div>
+  <div class="barsub">n=64</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">SCHOOL</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.3%"></div></div>
+  <div class="barvalue">0.3%</div>
+  <div class="barsub">n=11</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">REDSLAND</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.2%"></div></div>
+  <div class="barvalue">0.2%</div>
+  <div class="barsub">n=7</div>
+</div></div>
+<div class="miniCard"><h3>REX：年齢帯</h3><div class="barrow">
+  <div class="barlabel">50代</div>
+  <div class="bartrack"><div class="barfill red" style="width:35.2%"></div></div>
+  <div class="barvalue">35.2%</div>
+  <div class="barsub">n=1,252</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">40代</div>
+  <div class="bartrack"><div class="barfill red" style="width:24.5%"></div></div>
+  <div class="barvalue">24.5%</div>
+  <div class="barsub">n=872</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">60代</div>
+  <div class="bartrack"><div class="barfill red" style="width:16.9%"></div></div>
+  <div class="barvalue">16.9%</div>
+  <div class="barsub">n=601</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">30代</div>
+  <div class="bartrack"><div class="barfill red" style="width:11.6%"></div></div>
+  <div class="barvalue">11.6%</div>
+  <div class="barsub">n=414</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">20代</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.9%"></div></div>
+  <div class="barvalue">4.9%</div>
+  <div class="barsub">n=173</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">10代以下</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.0%"></div></div>
+  <div class="barvalue">4.0%</div>
+  <div class="barsub">n=143</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">70代以上</div>
+  <div class="bartrack"><div class="barfill red" style="width:3.0%"></div></div>
+  <div class="barvalue">3.0%</div>
+  <div class="barsub">n=106</div>
+</div></div>
+<div class="miniCard"><h3>REX：都道府県</h3><div class="barrow">
+  <div class="barlabel">埼玉県</div>
+  <div class="bartrack"><div class="barfill red" style="width:63.2%"></div></div>
+  <div class="barvalue">63.2%</div>
+  <div class="barsub">n=2,247</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">東京都</div>
+  <div class="bartrack"><div class="barfill red" style="width:15.2%"></div></div>
+  <div class="barvalue">15.2%</div>
+  <div class="barsub">n=540</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">神奈川県</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.9%"></div></div>
+  <div class="barvalue">4.9%</div>
+  <div class="barsub">n=173</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">千葉県</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.4%"></div></div>
+  <div class="barvalue">4.4%</div>
+  <div class="barsub">n=155</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">群馬県</div>
+  <div class="bartrack"><div class="barfill red" style="width:2.0%"></div></div>
+  <div class="barvalue">2.0%</div>
+  <div class="barsub">n=71</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">栃木県</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.9%"></div></div>
+  <div class="barvalue">1.9%</div>
+  <div class="barsub">n=66</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">茨城県</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.3%"></div></div>
+  <div class="barvalue">1.3%</div>
+  <div class="barsub">n=46</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">京都府</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.6%"></div></div>
+  <div class="barvalue">0.6%</div>
+  <div class="barsub">n=21</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">長野県</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.6%"></div></div>
+  <div class="barvalue">0.6%</div>
+  <div class="barsub">n=20</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">福島県</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.5%"></div></div>
+  <div class="barvalue">0.5%</div>
+  <div class="barsub">n=19</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">大阪府</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.5%"></div></div>
+  <div class="barvalue">0.5%</div>
+  <div class="barsub">n=19</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">静岡県</div>
+  <div class="bartrack"><div class="barfill red" style="width:0.5%"></div></div>
+  <div class="barvalue">0.5%</div>
+  <div class="barsub">n=18</div>
+</div></div>
+<div class="miniCard"><h3>REX：市区町村 Top15</h3><div class="barrow">
+  <div class="barlabel">川口市</div>
+  <div class="bartrack"><div class="barfill red" style="width:6.2%"></div></div>
+  <div class="barvalue">6.2%</div>
+  <div class="barsub">n=221</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">さいたま市浦和区</div>
+  <div class="bartrack"><div class="barfill red" style="width:5.5%"></div></div>
+  <div class="barvalue">5.5%</div>
+  <div class="barsub">n=196</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">さいたま市南区</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.6%"></div></div>
+  <div class="barvalue">4.6%</div>
+  <div class="barsub">n=165</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">さいたま市緑区</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.6%"></div></div>
+  <div class="barvalue">4.6%</div>
+  <div class="barsub">n=165</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">越谷市</div>
+  <div class="bartrack"><div class="barfill red" style="width:3.2%"></div></div>
+  <div class="barvalue">3.2%</div>
+  <div class="barsub">n=112</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">上尾市</div>
+  <div class="bartrack"><div class="barfill red" style="width:2.3%"></div></div>
+  <div class="barvalue">2.3%</div>
+  <div class="barsub">n=80</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">川越市</div>
+  <div class="bartrack"><div class="barfill red" style="width:2.0%"></div></div>
+  <div class="barvalue">2.0%</div>
+  <div class="barsub">n=72</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">さいたま市見沼区</div>
+  <div class="bartrack"><div class="barfill red" style="width:2.0%"></div></div>
+  <div class="barvalue">2.0%</div>
+  <div class="barsub">n=71</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">さいたま市中央区</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.9%"></div></div>
+  <div class="barvalue">1.9%</div>
+  <div class="barsub">n=69</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">さいたま市桜区</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.8%"></div></div>
+  <div class="barvalue">1.8%</div>
+  <div class="barsub">n=65</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">さいたま市岩槻区</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.7%"></div></div>
+  <div class="barvalue">1.7%</div>
+  <div class="barsub">n=62</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">練馬区</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.7%"></div></div>
+  <div class="barvalue">1.7%</div>
+  <div class="barsub">n=59</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">春日部市</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.5%"></div></div>
+  <div class="barvalue">1.5%</div>
+  <div class="barsub">n=53</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">足立区</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.4%"></div></div>
+  <div class="barvalue">1.4%</div>
+  <div class="barsub">n=51</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">板橋区</div>
+  <div class="bartrack"><div class="barfill red" style="width:1.4%"></div></div>
+  <div class="barvalue">1.4%</div>
+  <div class="barsub">n=50</div>
+</div></div>
+<div class="miniCard"><h3>REX：メルマガ許諾</h3><div class="barrow">
+  <div class="barlabel">1</div>
+  <div class="bartrack"><div class="barfill red" style="width:95.9%"></div></div>
+  <div class="barvalue">95.9%</div>
+  <div class="barsub">n=3,416</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">0</div>
+  <div class="bartrack"><div class="barfill red" style="width:4.1%"></div></div>
+  <div class="barvalue">4.1%</div>
+  <div class="barsub">n=146</div>
+</div></div>
+<div class="miniCard"><h3>REX：2026百年構想HG来場回数帯</h3><div class="barrow">
+  <div class="barlabel">1回</div>
+  <div class="bartrack"><div class="barfill red" style="width:40.2%"></div></div>
+  <div class="barvalue">40.2%</div>
+  <div class="barsub">n=852</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">2〜3回</div>
+  <div class="bartrack"><div class="barfill red" style="width:38.4%"></div></div>
+  <div class="barvalue">38.4%</div>
+  <div class="barsub">n=813</div>
+</div>
+<div class="barrow">
+  <div class="barlabel">4回以上</div>
+  <div class="bartrack"><div class="barfill red" style="width:21.4%"></div></div>
+  <div class="barvalue">21.4%</div>
+  <div class="barsub">n=454</div>
+</div></div></div>
+</section>
+
+<section id="direction" class="card">
+  <h2>改善方針：発信設計への落とし込み</h2>
+  <div class="grid three">
+    <div class="miniCard"><h3>1. 告知の主役を一つにする</h3><p>全体告知では「来場者全員プレゼント」「グルメ」「REDSジャンボ」のように、子ども有無に関係なく刺さるものを前面に出す。</p></div>
+    <div class="miniCard"><h3>2. ファミリー施策は対象者別に出す</h3><p>小学生向け全プレ・サッカー体験は、小学生家庭向けの別クリエイティブ・別見出しで出す。全体告知の中では“詳細導線”に置く。</p></div>
+    <div class="miniCard"><h3>3. 早期判断層と予定待ち層を分ける</h3><p>1か月前には「行く理由」、2〜3週間前には「体験の詳細」、直前は「迷っている人の不安解消」に役割分担する。</p></div>
+  </div>
+  <div class="callout"><strong>レポート用コメント案：</strong><br>今回の結果から、イベント告知の課題は情報量そのものよりも、複数の企画を同じ重みで並べたことで、誰に何を届けたいのかが見えにくくなった点にあると考えられる。特に小学生向け施策は対象者には強く反応している一方、全体では魅力度が伸びにくい。今後は、全体に効くフックと対象者別に効くフックを分け、初報・詳細・直前告知の役割を整理することで、より伝わりやすい発信設計につなげたい。</div>
+</section>
+
+<section id="appendix" class="card">
+  <h2>詳細クロス表・補足集計</h2>
+  <p class="note">割合は各Q12区分内での構成比。Q4は「2026年3月22日のGoGoReds!デーに来場した」を除外して非来場理由として集計。</p>
+  <details><summary>Q12 × 居住エリア</summary><h4>Q12 × 居住エリア</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>さいたま市内</th><th>埼玉県内（さいたま市外）</th><th>東京都</th><th>神奈川県</th><th>千葉県</th><th>茨城県・栃木県・群馬県</th><th>その他</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.155);font-weight:500;">23.7%<small>n=530</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.193);font-weight:500;">33.3%<small>n=747</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.140);font-weight:500;">19.9%<small>n=446</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.083);font-weight:500;">5.8%<small>n=131</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.078);font-weight:500;">4.5%<small>n=100</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.081);font-weight:500;">5.3%<small>n=119</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.090);font-weight:500;">7.5%<small>n=167</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.188);font-weight:500;">31.9%<small>n=68</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.167);font-weight:500;">26.8%<small>n=57</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.137);font-weight:500;">19.2%<small>n=41</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.075);font-weight:500;">3.8%<small>n=8</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.096);font-weight:500;">8.9%<small>n=19</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.073);font-weight:500;">3.3%<small>n=7</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.084);font-weight:500;">6.1%<small>n=13</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.190);font-weight:500;">32.5%<small>n=233</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.210);font-weight:700;">37.5%<small>n=269</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.115);font-weight:500;">13.8%<small>n=99</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.079);font-weight:500;">4.9%<small>n=35</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.072);font-weight:500;">2.9%<small>n=21</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.076);font-weight:500;">3.9%<small>n=28</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.078);font-weight:500;">4.6%<small>n=33</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.160);font-weight:500;">25.0%<small>n=80</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.215);font-weight:700;">38.8%<small>n=124</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.110);font-weight:500;">12.5%<small>n=40</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.091);font-weight:500;">7.8%<small>n=25</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.072);font-weight:500;">3.1%<small>n=10</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.082);font-weight:500;">5.6%<small>n=18</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.089);font-weight:500;">7.2%<small>n=23</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.173);font-weight:500;">28.4%<small>n=536</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.217);font-weight:700;">39.2%<small>n=741</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.113);font-weight:500;">13.3%<small>n=251</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.075);font-weight:500;">3.7%<small>n=69</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.075);font-weight:500;">3.7%<small>n=70</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.080);font-weight:500;">5.0%<small>n=94</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.087);font-weight:500;">6.8%<small>n=129</small></span></td></tr></tbody></table></div></details><details><summary>Q12 × ホームゲーム来場頻度</summary><h4>Q12 × ホームゲーム来場頻度</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>ほぼ毎試合行く</th><th>2〜3試合に1回程度行く</th><th>シーズンに数回行く</th><th>年に1回程度行く</th><th>最近1年入っていない</th><th>ホームゲーム観戦経験がない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.120);font-weight:500;">14.9%<small>n=334</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.137);font-weight:500;">19.3%<small>n=433</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.221);font-weight:700;">40.2%<small>n=900</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.100);font-weight:500;">10.0%<small>n=225</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.111);font-weight:500;">12.9%<small>n=288</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.071);font-weight:500;">2.7%<small>n=60</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.098);font-weight:500;">9.4%<small>n=20</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.139);font-weight:500;">19.7%<small>n=42</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.257);font-weight:700;">49.3%<small>n=105</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.094);font-weight:500;">8.5%<small>n=18</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.105);font-weight:500;">11.3%<small>n=24</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.068);font-weight:500;">1.9%<small>n=4</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.096);font-weight:500;">8.9%<small>n=64</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.138);font-weight:500;">19.5%<small>n=140</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.258);font-weight:700;">49.4%<small>n=355</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.097);font-weight:500;">9.3%<small>n=67</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.096);font-weight:500;">9.1%<small>n=65</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.075);font-weight:500;">3.8%<small>n=27</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.095);font-weight:500;">8.8%<small>n=28</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.129);font-weight:500;">17.2%<small>n=55</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.271);font-weight:700;">52.8%<small>n=169</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.103);font-weight:500;">10.6%<small>n=34</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.092);font-weight:500;">8.1%<small>n=26</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.070);font-weight:500;">2.5%<small>n=8</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.111);font-weight:500;">12.8%<small>n=241</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.134);font-weight:500;">18.5%<small>n=349</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.233);font-weight:700;">43.2%<small>n=817</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.104);font-weight:500;">11.1%<small>n=209</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.106);font-weight:500;">11.5%<small>n=217</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.072);font-weight:500;">3.0%<small>n=57</small></span></td></tr></tbody></table></div></details><details><summary>Q12 × GoGoReds!デー来場経験</summary><h4>Q12 × GoGoReds!デー来場経験</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>2026年3月22日に来場した</th><th>2026年は来場していないが、過去に来場したことがある</th><th>来場したことはない</th><th>GoGoReds!デーを知らない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.138);font-weight:500;">19.6%<small>n=438</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.218);font-weight:700;">39.6%<small>n=887</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.190);font-weight:500;">32.4%<small>n=726</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.094);font-weight:500;">8.4%<small>n=189</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.124);font-weight:500;">16.0%<small>n=34</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.280);font-weight:700;">54.9%<small>n=117</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.160);font-weight:500;">24.9%<small>n=53</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.077);font-weight:500;">4.2%<small>n=9</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.156);font-weight:500;">24.0%<small>n=172</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.233);font-weight:700;">43.2%<small>n=310</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.166);font-weight:500;">26.6%<small>n=191</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.085);font-weight:500;">6.3%<small>n=45</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.153);font-weight:500;">23.1%<small>n=74</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.232);font-weight:700;">43.1%<small>n=138</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.172);font-weight:500;">28.1%<small>n=90</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.082);font-weight:500;">5.6%<small>n=18</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.126);font-weight:500;">16.5%<small>n=311</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.228);font-weight:700;">42.1%<small>n=796</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.201);font-weight:500;">35.3%<small>n=668</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.084);font-weight:500;">6.1%<small>n=115</small></span></td></tr></tbody></table></div></details><details><summary>Q12 × GW外出・レジャー予定</summary><h4>Q12 × GW外出・レジャー予定</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>すでにある</th><th>まだ決めていない</th><th>今のところない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.234);font-weight:700;">43.5%<small>n=974</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.201);font-weight:500;">35.3%<small>n=790</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.145);font-weight:500;">21.2%<small>n=476</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.244);font-weight:700;">46.0%<small>n=98</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.201);font-weight:500;">35.2%<small>n=75</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.135);font-weight:500;">18.8%<small>n=40</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.253);font-weight:700;">48.2%<small>n=346</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.228);font-weight:700;">41.9%<small>n=301</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.100);font-weight:500;">9.9%<small>n=71</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.210);font-weight:700;">37.5%<small>n=120</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.225);font-weight:700;">41.2%<small>n=132</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.145);font-weight:500;">21.2%<small>n=68</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.207);font-weight:700;">36.8%<small>n=696</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.217);font-weight:700;">39.2%<small>n=740</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.156);font-weight:500;">24.0%<small>n=454</small></span></td></tr></tbody></table></div></details><details><summary>Q12 × 来場判断タイミング</summary><h4>Q12 × 来場判断タイミング</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>1か月以上前に決めることが多い</th><th>2〜3週間前に決めることが多い</th><th>1週間前〜前日に決めることが多い</th><th>当日に決めることが多い</th><th>他の外出予定との兼ね合いで決めることが多い</th><th>対戦相手や企画内容を見て決めることが多い</th><th>子どもの予定が決まってから考えることが多い</th><th>あまり決まっていない</th><th>ホームゲームに行ったことがないのでわからない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.225);font-weight:700;">41.2%<small>n=924</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.118);font-weight:500;">14.6%<small>n=327</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.110);font-weight:500;">12.5%<small>n=279</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.064);font-weight:500;">1.0%<small>n=22</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.097);font-weight:500;">9.3%<small>n=209</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.098);font-weight:500;">9.6%<small>n=215</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.061);font-weight:500;">0.2%<small>n=4</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.100);font-weight:500;">10.0%<small>n=225</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.066);font-weight:500;">1.6%<small>n=35</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.201);font-weight:500;">35.2%<small>n=75</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.141);font-weight:500;">20.2%<small>n=43</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.101);font-weight:500;">10.3%<small>n=22</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.062);font-weight:500;">0.5%<small>n=1</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.105);font-weight:500;">11.3%<small>n=24</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.081);font-weight:500;">5.2%<small>n=11</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.088);font-weight:500;">7.0%<small>n=15</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.096);font-weight:500;">8.9%<small>n=19</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.066);font-weight:500;">1.4%<small>n=3</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.193);font-weight:500;">33.1%<small>n=238</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.117);font-weight:500;">14.2%<small>n=102</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.093);font-weight:500;">8.4%<small>n=60</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.062);font-weight:500;">0.4%<small>n=3</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.096);font-weight:500;">9.1%<small>n=65</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.083);font-weight:500;">5.7%<small>n=41</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.155);font-weight:500;">23.7%<small>n=170</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.073);font-weight:500;">3.2%<small>n=23</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.069);font-weight:500;">2.2%<small>n=16</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.177);font-weight:500;">29.4%<small>n=94</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.133);font-weight:500;">18.1%<small>n=58</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.084);font-weight:500;">5.9%<small>n=19</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.061);font-weight:500;">0.3%<small>n=1</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.087);font-weight:500;">6.9%<small>n=22</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.081);font-weight:500;">5.3%<small>n=17</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.172);font-weight:500;">28.1%<small>n=90</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.080);font-weight:500;">5.0%<small>n=16</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.064);font-weight:500;">0.9%<small>n=3</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.216);font-weight:700;">39.0%<small>n=737</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.118);font-weight:500;">14.4%<small>n=272</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.104);font-weight:500;">11.0%<small>n=208</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.064);font-weight:500;">1.1%<small>n=20</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.098);font-weight:500;">9.4%<small>n=178</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.104);font-weight:500;">11.0%<small>n=208</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.073);font-weight:500;">3.3%<small>n=62</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.095);font-weight:500;">8.7%<small>n=165</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.068);font-weight:500;">2.1%<small>n=40</small></span></td></tr></tbody></table></div></details><details><summary>Q12 × 最も行きたい日程</summary><h4>Q12 × 最も行きたい日程</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>4月25日（土）vs 横浜F・マリノス</th><th>4月29日（水・祝）vs 川崎フロンターレ</th><th>5月2日（土）vs ジェフユナイテッド市原・千葉</th><th>特にない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.110);font-weight:500;">12.6%<small>n=282</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.130);font-weight:500;">17.5%<small>n=393</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.208);font-weight:700;">36.9%<small>n=827</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.192);font-weight:500;">32.9%<small>n=738</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.165);font-weight:500;">26.3%<small>n=56</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.105);font-weight:500;">11.3%<small>n=24</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.212);font-weight:700;">38.0%<small>n=81</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.158);font-weight:500;">24.4%<small>n=52</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.153);font-weight:500;">23.3%<small>n=167</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.124);font-weight:500;">16.0%<small>n=115</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.224);font-weight:700;">41.1%<small>n=295</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.139);font-weight:500;">19.6%<small>n=141</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.119);font-weight:500;">14.7%<small>n=47</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.139);font-weight:500;">19.7%<small>n=63</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.235);font-weight:700;">43.8%<small>n=140</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.148);font-weight:500;">21.9%<small>n=70</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.123);font-weight:500;">15.7%<small>n=296</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.151);font-weight:500;">22.8%<small>n=430</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.199);font-weight:500;">34.7%<small>n=655</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.168);font-weight:500;">26.9%<small>n=509</small></span></td></tr></tbody></table></div></details><details><summary>Q12 × 性別</summary><h4>Q12 × 性別</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>男性</th><th>女性</th><th>その他</th><th>回答しない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">73.5%<small>n=1,647</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.157);font-weight:500;">24.2%<small>n=543</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.063);font-weight:500;">0.7%<small>n=16</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.066);font-weight:500;">1.5%<small>n=34</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">86.9%<small>n=185</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.111);font-weight:500;">12.7%<small>n=27</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.062);font-weight:500;">0.5%<small>n=1</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">82.6%<small>n=593</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.122);font-weight:500;">15.6%<small>n=112</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.061);font-weight:500;">0.1%<small>n=1</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.067);font-weight:500;">1.7%<small>n=12</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">82.8%<small>n=265</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.121);font-weight:500;">15.3%<small>n=49</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.068);font-weight:500;">1.9%<small>n=6</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">78.0%<small>n=1,475</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.146);font-weight:500;">21.4%<small>n=404</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.062);font-weight:500;">0.6%<small>n=11</small></span></td></tr></tbody></table></div></details><details><summary>Q12 × 回答者年代</summary><h4>Q12 × 回答者年代</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>10代</th><th>20代</th><th>30代</th><th>40代</th><th>50代</th><th>60代以上</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.081);font-weight:500;">5.3%<small>n=118</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.100);font-weight:500;">10.0%<small>n=225</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.125);font-weight:500;">16.2%<small>n=362</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.154);font-weight:500;">23.5%<small>n=527</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.191);font-weight:500;">32.8%<small>n=735</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.109);font-weight:500;">12.2%<small>n=273</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.083);font-weight:500;">5.6%<small>n=12</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.276);font-weight:700;">54.0%<small>n=115</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.206);font-weight:700;">36.6%<small>n=78</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.075);font-weight:500;">3.8%<small>n=8</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.061);font-weight:500;">0.3%<small>n=2</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.062);font-weight:500;">0.6%<small>n=4</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.150);font-weight:500;">22.6%<small>n=162</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.297);font-weight:700;">59.3%<small>n=426</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.126);font-weight:500;">16.4%<small>n=118</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.063);font-weight:500;">0.8%<small>n=6</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.061);font-weight:500;">0.3%<small>n=1</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.071);font-weight:500;">2.8%<small>n=9</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.280);font-weight:700;">55.0%<small>n=176</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.223);font-weight:700;">40.6%<small>n=130</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.065);font-weight:500;">1.2%<small>n=4</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.1%<small>n=2</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.111);font-weight:500;">12.8%<small>n=241</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.249);font-weight:700;">47.2%<small>n=892</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.220);font-weight:700;">39.9%<small>n=755</small></span></td></tr></tbody></table></div></details><details><summary>Q12 × 結婚状況</summary><h4>Q12 × 結婚状況</h4><div class="tablewrap"><table class="heatmap"><thead><tr><th>Q12区分</th><th>既婚</th><th>未婚</th><th>その他</th><th>回答しない</th></tr></thead><tbody><tr><td>子どもなし</td><td><span class="heat" style="background:rgba(217,0,27,0.197);font-weight:500;">34.2%<small>n=766</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.286);font-weight:700;">56.6%<small>n=1,267</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.069);font-weight:500;">2.2%<small>n=50</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.088);font-weight:500;">7.0%<small>n=157</small></span></td></tr>
+<tr><td>未就学児</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">95.8%<small>n=204</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.064);font-weight:500;">0.9%<small>n=2</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.073);font-weight:500;">3.3%<small>n=7</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.060);font-weight:500;">0.0%<small>n=0</small></span></td></tr>
+<tr><td>小学生</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">96.5%<small>n=693</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.067);font-weight:500;">1.7%<small>n=12</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.066);font-weight:500;">1.5%<small>n=11</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.061);font-weight:500;">0.3%<small>n=2</small></span></td></tr>
+<tr><td>中学生</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">95.9%<small>n=307</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.068);font-weight:500;">1.9%<small>n=6</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.061);font-weight:500;">0.3%<small>n=1</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.068);font-weight:500;">1.9%<small>n=6</small></span></td></tr>
+<tr><td>高校生以上</td><td><span class="heat" style="background:rgba(217,0,27,0.320);font-weight:700;">90.6%<small>n=1,713</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.071);font-weight:500;">2.7%<small>n=51</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.079);font-weight:500;">4.9%<small>n=92</small></span></td><td><span class="heat" style="background:rgba(217,0,27,0.067);font-weight:500;">1.8%<small>n=34</small></span></td></tr></tbody></table></div></details><details open><summary>Q12 × Q4 非来場理由（GoGoReds!デー来場者を除く／各区分Top8）</summary><h4>Q12 × 非来場理由</h4><div class="tablewrap"><table class=""><thead><tr><th>Q12区分</th><th>有効n</th><th>内訳</th></tr></thead><tbody><tr><td>子どもなし</td><td>1,855</td><td><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>14.6% / n=271</span></div><div class="stackline"><b>子ども550円は自分には関係ないと思った</b><span>12.3% / n=228</span></div><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>12.2% / n=226</span></div><div class="stackline"><b>その他</b><span>7.2% / n=133</span></div><div class="stackline"><b>通常のリーグ戦と比べて、特別に行きたいとは思わなかった</b><span>7.0% / n=130</span></div><div class="stackline"><b>キックオフ時間が16時で行きにくかった</b><span>4.9% / n=91</span></div><div class="stackline"><b>アクセスや移動が負担だった</b><span>4.9% / n=90</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>4.7% / n=88</span></div></td></tr>
+<tr><td>未就学児</td><td>179</td><td><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>18.4% / n=33</span></div><div class="stackline"><b>その他</b><span>16.8% / n=30</span></div><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>11.7% / n=21</span></div><div class="stackline"><b>キックオフ時間が16時で行きにくかった</b><span>7.8% / n=14</span></div><div class="stackline"><b>2026年3月22日がGoGoReds!デーであることを知らなかった</b><span>4.5% / n=8</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>4.5% / n=8</span></div><div class="stackline"><b>子ども550円は自分には関係ないと思った</b><span>4.5% / n=8</span></div><div class="stackline"><b>通常のリーグ戦と比べて、特別に行きたいとは思わなかった</b><span>4.5% / n=8</span></div></td></tr>
+<tr><td>小学生</td><td>557</td><td><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>25.9% / n=144</span></div><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>10.8% / n=60</span></div><div class="stackline"><b>キックオフ時間が16時で行きにくかった</b><span>9.5% / n=53</span></div><div class="stackline"><b>その他</b><span>7.4% / n=41</span></div><div class="stackline"><b>3連休の最終日だったため、行くのを控えた</b><span>7.4% / n=41</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>5.6% / n=31</span></div><div class="stackline"><b>2026年3月22日がGoGoReds!デーであることを知らなかった</b><span>5.0% / n=28</span></div><div class="stackline"><b>アクセスや移動が負担だった</b><span>4.5% / n=25</span></div></td></tr>
+<tr><td>中学生</td><td>250</td><td><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>29.2% / n=73</span></div><div class="stackline"><b>その他</b><span>13.6% / n=34</span></div><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>10.4% / n=26</span></div><div class="stackline"><b>子ども550円は自分には関係ないと思った</b><span>5.2% / n=13</span></div><div class="stackline"><b>通常のリーグ戦と比べて、特別に行きたいとは思わなかった</b><span>4.8% / n=12</span></div><div class="stackline"><b>お花見などの別の予定を立てていた</b><span>4.8% / n=12</span></div><div class="stackline"><b>キックオフ時間が16時で行きにくかった</b><span>4.8% / n=12</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>4.4% / n=11</span></div></td></tr>
+<tr><td>高校生以上</td><td>1,596</td><td><div class="stackline"><b>仕事・学校・部活などで都合が合わなかった</b><span>16.9% / n=270</span></div><div class="stackline"><b>子ども550円は自分には関係ないと思った</b><span>12.7% / n=202</span></div><div class="stackline"><b>浦和レッズのチーム状況が来場の後押しにならなかった</b><span>11.2% / n=178</span></div><div class="stackline"><b>その他</b><span>8.6% / n=137</span></div><div class="stackline"><b>当日のイベントや内容をよく知らなかった</b><span>6.0% / n=95</span></div><div class="stackline"><b>通常のリーグ戦と比べて、特別に行きたいとは思わなかった</b><span>4.9% / n=79</span></div><div class="stackline"><b>対戦相手（町田）にあまり興味を持てなかった</b><span>4.7% / n=75</span></div><div class="stackline"><b>2026年3月22日がGoGoReds!デーであることを知らなかった</b><span>4.6% / n=74</span></div></td></tr></tbody></table></div></details>
+  <h3 style="margin-top:24px;">JID / REX別の補足</h3>
+  <details><summary>JID/REX別：居住エリア</summary><h4>JID/REX別：居住エリア</h4><div class="tablewrap"><table class=""><thead><tr><th>区分</th><th>JID</th><th>REX</th><th>全体</th></tr></thead><tbody><tr><td>さいたま市内</td><td>28.9%（525）</td><td>25.9%（922）</td><td>26.9%（1,447）</td></tr>
+<tr><td>埼玉県内（さいたま市外）</td><td>34.5%（627）</td><td>36.8%（1,311）</td><td>36.0%（1,938）</td></tr>
+<tr><td>東京都</td><td>18.1%（329）</td><td>15.4%（548）</td><td>16.3%（877）</td></tr>
+<tr><td>神奈川県</td><td>5.2%（94）</td><td>4.9%（174）</td><td>5.0%（268）</td></tr>
+<tr><td>千葉県</td><td>3.4%（62）</td><td>4.4%（158）</td><td>4.1%（220）</td></tr>
+<tr><td>茨城県・栃木県・群馬県</td><td>4.5%（82）</td><td>5.2%（184）</td><td>4.9%（266）</td></tr>
+<tr><td>その他</td><td>5.5%（100）</td><td>7.4%（265）</td><td>6.8%（365）</td></tr></tbody></table></div></details><details><summary>JID/REX別：来場頻度</summary><h4>JID/REX別：来場頻度</h4><div class="tablewrap"><table class=""><thead><tr><th>区分</th><th>JID</th><th>REX</th><th>全体</th></tr></thead><tbody><tr><td>ほぼ毎試合行く</td><td>14.9%（271）</td><td>11.7%（416）</td><td>12.8%（687）</td></tr>
+<tr><td>2〜3試合に1回程度行く</td><td>17.8%（324）</td><td>19.5%（695）</td><td>18.9%（1,019）</td></tr>
+<tr><td>シーズンに数回行く</td><td>41.5%（755）</td><td>44.7%（1,591）</td><td>43.6%（2,346）</td></tr>
+<tr><td>年に1回程度行く</td><td>9.0%（163）</td><td>10.9%（390）</td><td>10.3%（553）</td></tr>
+<tr><td>最近1年入っていない</td><td>13.4%（243）</td><td>10.6%（377）</td><td>11.5%（620）</td></tr>
+<tr><td>ホームゲーム観戦経験がない</td><td>3.5%（63）</td><td>2.6%（93）</td><td>2.9%（156）</td></tr></tbody></table></div></details><details><summary>JID/REX別：GoGoReds!デー来場経験</summary><h4>JID/REX別：GoGoReds!デー来場経験</h4><div class="tablewrap"><table class=""><thead><tr><th>区分</th><th>JID</th><th>REX</th><th>全体</th></tr></thead><tbody><tr><td>2026年3月22日に来場した</td><td>20.4%（371）</td><td>18.5%（658）</td><td>19.1%（1,029）</td></tr>
+<tr><td>2026年は来場していないが、過去に来場したことがある</td><td>40.4%（734）</td><td>42.5%（1,514）</td><td>41.8%（2,248）</td></tr>
+<tr><td>来場したことはない</td><td>31.4%（572）</td><td>32.5%（1,156）</td><td>32.1%（1,728）</td></tr>
+<tr><td>GoGoReds!デーを知らない</td><td>7.8%（142）</td><td>6.6%（234）</td><td>7.0%（376）</td></tr></tbody></table></div></details><details><summary>JID/REX別：来場判断タイミング</summary><h4>JID/REX別：来場判断タイミング</h4><div class="tablewrap"><table class=""><thead><tr><th>区分</th><th>JID</th><th>REX</th><th>全体</th></tr></thead><tbody><tr><td>1か月以上前に決めることが多い</td><td>36.0%（654）</td><td>39.7%（1,414）</td><td>38.4%（2,068）</td></tr>
+<tr><td>2〜3週間前に決めることが多い</td><td>15.7%（285）</td><td>14.5%（517）</td><td>14.9%（802）</td></tr>
+<tr><td>1週間前〜前日に決めることが多い</td><td>11.4%（208）</td><td>10.7%（380）</td><td>10.9%（588）</td></tr>
+<tr><td>当日に決めることが多い</td><td>0.4%（8）</td><td>1.1%（39）</td><td>0.9%（47）</td></tr>
+<tr><td>他の外出予定との兼ね合いで決めることが多い</td><td>10.6%（192）</td><td>8.6%（306）</td><td>9.3%（498）</td></tr>
+<tr><td>対戦相手や企画内容を見て決めることが多い</td><td>8.5%（154）</td><td>9.5%（338）</td><td>9.1%（492）</td></tr>
+<tr><td>子どもの予定が決まってから考えることが多い</td><td>6.3%（115）</td><td>6.3%（226）</td><td>6.3%（341）</td></tr>
+<tr><td>あまり決まっていない</td><td>9.2%（168）</td><td>7.9%（280）</td><td>8.3%（448）</td></tr>
+<tr><td>ホームゲームに行ったことがないのでわからない</td><td>1.9%（35）</td><td>1.7%（62）</td><td>1.8%（97）</td></tr></tbody></table></div></details><details><summary>JID/REX別：最も行きたい日程</summary><h4>JID/REX別：最も行きたい日程</h4><div class="tablewrap"><table class=""><thead><tr><th>区分</th><th>JID</th><th>REX</th><th>全体</th></tr></thead><tbody><tr><td>4月25日（土）vs 横浜F・マリノス</td><td>16.3%（297）</td><td>15.5%（551）</td><td>15.8%（848）</td></tr>
+<tr><td>4月29日（水・祝）vs 川崎フロンターレ</td><td>20.3%（369）</td><td>18.4%（656）</td><td>19.0%（1,025）</td></tr>
+<tr><td>5月2日（土）vs ジェフユナイテッド市原・千葉</td><td>34.5%（628）</td><td>38.5%（1,370）</td><td>37.1%（1,998）</td></tr>
+<tr><td>特にない</td><td>28.9%（525）</td><td>27.7%（985）</td><td>28.1%（1,510）</td></tr></tbody></table></div></details><details><summary>JID/REX別：子ども年代</summary><h4>JID/REX別：子ども年代</h4><div class="tablewrap"><table class=""><thead><tr><th>区分</th><th>JID</th><th>REX</th><th>全体</th></tr></thead><tbody><tr><td>子供はいない</td><td>40.8%（742）</td><td>42.1%（1,498）</td><td>41.6%（2,240）</td></tr>
+<tr><td>未就学児の子どもがいる</td><td>3.6%（65）</td><td>4.2%（148）</td><td>4.0%（213）</td></tr>
+<tr><td>小学生の子どもがいる</td><td>12.9%（235）</td><td>13.6%（483）</td><td>13.3%（718）</td></tr>
+<tr><td>中学生の子どもがいる</td><td>5.9%（107）</td><td>6.0%（213）</td><td>5.9%（320）</td></tr>
+<tr><td>高校生以上の子どもがいる</td><td>36.8%（670）</td><td>34.3%（1,220）</td><td>35.1%（1,890）</td></tr></tbody></table></div></details>
+</section>
+
+<div class="footer">作成日：2026年4月27日 / 入力ファイル：統合データ出力_縦持ち_JID_20260427_091753.xlsx、統合データ出力_縦持ち_REX_20260427_073122.xlsx / 集計単位：回答者ベース</div>
+</main>
+</body>
+</html>
